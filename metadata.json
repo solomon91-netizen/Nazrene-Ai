@@ -1,0 +1,6 @@
+{
+  "name": "Nazrene AI",
+  "description": "Nazrene AI helps businesses improve customer engagement, streamline operations and reduce repetitive work through practical AI solutions and automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

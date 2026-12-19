@@ -9,6 +9,7 @@ import {
 } from 'react-router-dom';
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
 import { X } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Layout } from './components/Layout.tsx';
 import { MaraAvatar } from './components/MaraAvatar.tsx';
 import { MaraChat } from './components/MaraChat.tsx';
@@ -125,6 +126,7 @@ export default function App() {
       <BrowserRouter>
         <SiteContentProvider>
           <AppRoutes />
+          <SpeedInsights />
         </SiteContentProvider>
       </BrowserRouter>
     </MotionConfig>
